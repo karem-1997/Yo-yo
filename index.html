@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>من ندى لتوأم روحها يوتي ❤️🌙</title>
+    <title>من ندى لـ يوتي ❤️🌙</title>
     <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@1,700&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
     <style>
-        :root { --pink: #ff007f; --deep: #2d0036; --glass: rgba(255, 255, 255, 0.1); }
+        :root { --pink: #ff4d6d; --purple: #5a189a; --glass: rgba(255, 255, 255, 0.1); }
         body, html { margin: 0; padding: 0; width: 100%; height: 100%; overflow-x: hidden; background: #1a001f; font-family: 'Cairo', sans-serif; color: #fff; }
         
         #welcome-screen {
             position: fixed; top: 0; left: 0; width: 100%; height: 100%;
-            background: radial-gradient(circle at center, #4b0082 0%, #1a001f 100%);
+            background: radial-gradient(circle at center, #3c096c 0%, #10002b 100%);
             z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center;
         }
         .yoti-btn {
@@ -21,18 +21,17 @@
         }
         .yoti-btn:hover { background: var(--pink); color: #fff; transform: scale(1.1); }
 
-        #main-content { display: none; opacity: 0; transition: opacity 1s ease; padding-bottom: 50px; text-align: center; }
+        #main-content { display: none; opacity: 0; transition: opacity 1.5s ease; text-align: center; }
         .container { padding: 40px 20px; }
         
-        .timer-grid { display: flex; justify-content: center; gap: 8px; margin: 25px auto; }
-        .timer-box { background: var(--glass); border: 1px solid var(--pink); border-radius: 15px; width: 70px; padding: 10px; box-shadow: 0 0 10px rgba(255, 0, 127, 0.2); }
-        .timer-box span { display: block; font-size: 1.4rem; font-weight: 900; color: var(--pink); }
+        .timer-box { background: var(--glass); border-bottom: 3px solid var(--pink); border-radius: 15px; width: 75px; padding: 15px 5px; display: inline-block; margin: 5px; }
+        .timer-box span { display: block; font-size: 1.5rem; font-weight: 900; color: var(--pink); }
 
         .grid-layout { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; max-width: 400px; margin: 30px auto; }
-        .icon-btn { background: var(--glass); border: 2px solid var(--pink); border-radius: 20px; padding: 25px; cursor: pointer; transition: 0.3s; backdrop-filter: blur(10px); }
-        .icon-btn:hover { transform: translateY(-10px); box-shadow: 0 0 20px var(--pink); }
+        .icon-btn { background: var(--glass); border: 1px solid var(--pink); border-radius: 20px; padding: 25px; cursor: pointer; transition: 0.3s; }
+        .icon-btn:hover { transform: translateY(-10px); background: rgba(255, 77, 109, 0.2); }
 
-        .letter { background: var(--glass); border-radius: 30px; padding: 30px; margin: 30px auto; max-width: 500px; border-right: 5px solid var(--pink); line-height: 2; font-size: 1.2rem; }
+        .letter { background: var(--glass); border-radius: 30px; padding: 30px; margin: 30px auto; max-width: 500px; border-left: 5px solid var(--pink); line-height: 2; font-size: 1.2rem; }
         
         .sparkle { position: fixed; top: -20px; color: #fff; font-size: 15px; z-index: 1; animation: fall linear forwards; }
         @keyframes fall { to { transform: translateY(105vh) rotate(360deg); opacity: 0; } }
@@ -45,17 +44,17 @@
 <body>
 
     <div id="welcome-screen">
-        <div style="font-family: 'Amiri'; font-size: 2.2rem; margin-bottom: 30px; text-align: center;">إلى "يوتي" أختي اللي مخلفتهاش أمي ❤️🌙</div>
-        <button class="yoti-btn" onclick="startYoti()">ادخلي يا روحي</button>
-        <p style="margin-top: 20px; color: var(--pink); font-weight: 900; animation: bounce 1s infinite;">دوسي هنا يا توأمي 👇</p>
+        <div style="font-family: 'Amiri'; font-size: 2.2rem; margin-bottom: 30px; text-align: center; padding: 0 20px;">أغلى إنسانة عرفتها.. <br> رفيقة السهر والضحك "يوتي" ❤️🌙</div>
+        <button class="yoti-btn" onclick="startYoti()">يوتي</button>
+        <p style="margin-top: 20px; color: var(--pink); font-weight: bold; animation: pulse 1s infinite;">دوسي هنا يا توأمي 👇</p>
     </div>
 
     <div id="main-content">
         <div class="container">
-            <h1 style="font-size: 2.5rem; text-shadow: 0 0 15px var(--pink);">رمضان أحلى مع يوتي ❤️🌙</h1>
-            <p>كل رمضان وإحنا سوا وبنكشف أسرار بعض 😂</p>
+            <h1 style="font-size: 2.5rem; text-shadow: 0 0 15px var(--pink);">رمضان أحلى بوجودك يا يوتي ❤️</h1>
+            <p>مش لازم نكون في مكان واحد عشان نحس ببعض ✨</p>
 
-            <div class="timer-grid">
+            <div style="margin: 25px auto;">
                 <div class="timer-box"><span id="days">00</span>يوم</div>
                 <div class="timer-box"><span id="hours">00</span>ساعة</div>
                 <div class="timer-box"><span id="mins">00</span>دقيقة</div>
@@ -63,29 +62,29 @@
             </div>
 
             <div class="grid-layout">
-                <div class="icon-btn" onclick="pop(1)"><span>🍭</span><p>رغيك الكتير</p></div>
-                <div class="icon-btn" onclick="pop(2)"><span>🍕</span><p>فطارنا سوا</p></div>
-                <div class="icon-btn" onclick="pop(3)"><span>👭</span><p>عشرة العمر</p></div>
-                <div class="icon-btn" onclick="pop(4)"><span>🌙</span><p>دعوة ليكي</p></div>
+                <div class="icon-btn" onclick="pop(1)"><span>📱</span><p>رغينا</p></div>
+                <div class="icon-btn" onclick="pop(2)"><span>☕</span><p>سهرنا</p></div>
+                <div class="icon-btn" onclick="pop(3)"><span>🌟</span><p>سندي</p></div>
+                <div class="icon-btn" onclick="pop(4)"><span>🤲</span><p>دعوتي ليكي</p></div>
             </div>
 
             <div class="letter">
-                يا يوتي، مفيش كلام يوصف غلاوتك عندي. أنتِ اللي بتفهميني من نظرة عين، ورمضان معاكي بيبقى ليه طعم تاني خالص. يا رب نفضل دايماً "الديو" الجامد اللي مبيفترقش. رمضان كريم يا قلبي!
+                يا يوتي، رمضان السنة دي غير بيكي. المسافات عمرها ما كانت عائق طول ما قلوبنا سوا وبنشارك بعض كل لحظة وكل ضحكة. أنتِ الصاحبة اللي بتخفف عني أي حاجة بس بمجرد كلامنا. ربنا يديمك في حياتي يا توأمي.
             </div>
             <footer style="font-weight: 900; font-size: 1.8rem; color: var(--pink);">بكل الحب: نــدى ❤️</footer>
         </div>
     </div>
 
-    <audio id="yotiAudio" loop>
+    <audio id="yotiAudio" loop preload="auto">
         <source src="https://archive.org/download/RamadanFawazeer/RamadanInEgypt.mp3" type="audio/mpeg">
     </audio>
 
     <div class="overlay" onclick="unpop()"></div>
     <div id="msgPopup">
         <div class="card-inner">
-            <h2 id="msgTitle" style="color: var(--pink);"></h2>
+            <h2 id="msgTitle" style="color: var(--purple); font-family: 'Amiri';"></h2>
             <p id="msgBody" style="font-weight: bold; font-size: 1.2rem;"></p>
-            <button onclick="unpop()" style="margin-top: 20px; background: var(--pink); color: #fff; border: none; padding: 10px 25px; border-radius: 15px; cursor: pointer;">حب كبير يا نودي ❤️</button>
+            <button onclick="unpop()" style="margin-top: 20px; background: var(--pink); color: #fff; border: none; padding: 10px 25px; border-radius: 15px; cursor: pointer;">بحبك يا نودي ❤️</button>
         </div>
     </div>
 
@@ -106,10 +105,10 @@
             setTimeout(() => s.remove(), 5000);
         }
         const content = {
-            1: ["راديو يوتي", "رمضان يعني رغينا اللي مبيخلصش لحد السحور، وتفاصيل اليوم اللي لازم نحكيها لبعض بالثانية 😂"],
-            2: ["خروجة الفطار", "مجهزة نفسك ولا لسه؟ الفطار السنة دي لازم يكون عالمي زينا يا بنتي!"],
-            3: ["سندي", "شكراً إنك دايماً موجودة في كل لحظة، سواء بنضحك أو بنعيط. أنتِ بجد رزق."],
-            4: ["من قلبي", "يا رب رمضان ده يفتحلك أبواب الخير ويحققلك كل اللي بتتمنيه، ونفضل دايماً مع بعض."]
+            1: ["رغينا اللي مبيخلص", "أحلى حاجة في رمضان هي كلامنا وتفاصيلنا اللي بنحكيها لبعض، والوقت اللي بيعدي من غير ما نحس بوجودك."],
+            2: ["ونس السحر", "سهرنا سوا والونس اللي بنحسه رغم أي مسافات هو اللي بيخلي لرمضان طعم تاني خالص."],
+            3: ["رزق من ربنا", "أنتِ الصاحبة اللي بتفهمني من غير ما أتكلم، والروح اللي دايماً قريبة من قلبي."],
+            4: ["دعوة ليكي", "يا رب رمضان ده يكون كله جبر لخاطرك، ويحققلك كل اللي بتتمنيه يا يوتي يا غالية."]
         };
         function pop(id) {
             document.getElementById('msgTitle').innerText = content[id][0];
@@ -132,4 +131,3 @@
     </script>
 </body>
 </html>
-
